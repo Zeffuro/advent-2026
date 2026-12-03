@@ -1,0 +1,18 @@
+[package]
+name = "advent-2026"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "advent_2026"
+path = "src/lib.rs"
+
+[dependencies]
+inventory = "0.3.25"
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[[bench]]
+name = "aoc"
+harness = false
